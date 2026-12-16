@@ -10,7 +10,7 @@ I’m an AI and Data Science student in Pune, graduating in 2027. I’ve built P
 
 **Low-light face recognition** · [IEEE paper](https://ieeexplore.ieee.org/document/11484101) · [Source code](https://github.com/shreyagunjkar/face-recognition-in-low-light-conditions)
 
-My co-authors and I collected 600 images of three people. Table I of our paper reports 99.3% accuracy for fine-tuned MobileNetV2 and 99.0% for the hybrid CNN. These results compare the two models on a small dataset. Both used enhancement.
+I built a real-time interface for recognizing faces in dim lighting. My co-authors and I compared fine-tuned MobileNetV2 with a hybrid CNN using the same image enhancement pipeline.
 
 The draggable comparison uses a crop from the [public project screenshot](https://github.com/shreyagunjkar/face-recognition-in-low-light-conditions/blob/main/result_lowlight.jpeg). I applied the enhancement steps from [the real-time code](https://github.com/shreyagunjkar/face-recognition-in-low-light-conditions/blob/main/realtime_recognition.py) up to denoising. The input is a 186 × 186 crop starting at pixel (315, 193). The processing sequence is grayscale conversion, CLAHE (clip limit 3, 8 × 8 grid), adaptive gamma (1.6 for this crop), then non-local means denoising (10, 7, 21). The site displays the saved outputs without accessing a camera.
 
