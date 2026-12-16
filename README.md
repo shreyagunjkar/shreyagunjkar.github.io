@@ -1,6 +1,6 @@
 # Shreya Gunjkar
 
-I’m an AI and Data Science student in Pune, graduating in 2027. I’ve built Python tools at NVIDIA and worked on operational analytics at TK Elevators India. I’m looking for full-time roles in machine learning and developer tools.
+I’m an AI and Data Science student in Pune, graduating in 2027. I built Python tools as a Tools Development Intern at NVIDIA and am the first author of an [IEEE paper on low-light face recognition](https://ieeexplore.ieee.org/document/11484101). I’m looking for full-time roles in machine learning and developer tools.
 
 [LinkedIn](https://www.linkedin.com/in/shreya-gunjkar-s995/) · [GitHub](https://github.com/shreyagunjkar) · [Resume](assets/Shreya-Gunjkar-Resume.pdf)
 

@@ -57,12 +57,6 @@ enableDialog('telemetry', dialog => {
   return true;
 });
 
-const wave = document.querySelector('.wave');
-wave?.closest('h1')?.addEventListener('pointerenter', () => {
-  const animation = wave.getAnimations?.()[0];
-  if (animation?.playState === 'finished') animation.play();
-});
-
 const copy = document.querySelector('.copy');
 const email = document.querySelector('.email');
 const message = document.querySelector('.notice');
