@@ -98,7 +98,8 @@ h1 {
   color: var(--blue);
   margin-top: 13px;
 }
-.bio { margin: 28px 0 34px; font-size: clamp(16px,1.33vw,19px); line-height: 1.68; letter-spacing: -.012em; max-width: min(90%, 530px) }
+.bio { margin: 24px 0 30px; font-size: clamp(16px,1.3vw,18px); line-height: 1.6; letter-spacing: -.012em; max-width: min(92%, 560px) }
+.bio p + p { margin-top: .85em }
 .bio a, strong { color: var(--ink); font-weight: 650 }
 .bio a { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #a3abc6; text-decoration-thickness: 1px }
 .bio a:hover { color: var(--blue); text-decoration-color: currentColor }
