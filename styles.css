@@ -114,7 +114,13 @@ h2 { font-size: clamp(34px,3.2vw,45px); line-height: 1.15; letter-spacing: -.055
 .link { width: fit-content; padding: 6px 0; gap: 9px; font-size: 15px; font-weight: 600; line-height: 1.4 }
 .link svg { transition: transform .2s }
 .link:hover svg { transform: translate(2px,-2px) }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(25px,3vw,46px); margin-top: 34px }
+.featured, .pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(25px,3vw,46px); margin-top: 34px }
+.featured { scroll-margin-top: 32px; padding-bottom: 34px; border-bottom: 1px solid var(--rule) }
+@media (min-width: 741px) {
+  .featured .art { aspect-ratio: auto; min-height: 100% }
+  .featured .art img { position: absolute }
+  .featured .overline { margin-top: 0 }
+}
 .art { position: relative; overflow: hidden; border-radius: 12px; aspect-ratio: 16/9; isolation: isolate; background: #e8ebff }
 .art img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .55s ease-out }
 .art:hover img { transform: scale(1.026) }
@@ -140,8 +146,8 @@ h2 { font-size: clamp(34px,3.2vw,45px); line-height: 1.15; letter-spacing: -.055
 .overline span::before { content: '·'; margin-inline: 10px }
 h3 { font-size: clamp(25px,2.3vw,32px); font-weight: 600; line-height: 1.2; letter-spacing: -.044em }
 .pair article { display: flex; flex-direction: column; min-width: 0 }
-.pair p { margin: 14px 0 0 }
-.pair .result { margin-bottom: 23px }
+.projects article p { margin: 14px 0 0 }
+.projects .result { margin-bottom: 23px }
 .stack, .links { display: flex; flex-wrap: wrap; align-items: center; gap: 7px }
 .stack { margin: auto 0 0; padding: 0; list-style: none }
 .stack li { border-radius: 5px; padding: 4px 10px; background: #efeee8; font-size: 13px; font-weight: 550 }
@@ -235,7 +241,7 @@ footer a:hover { text-decoration: underline }
   .actions { gap: 9px }
   .social { padding-left: 6px; border: 0; margin: 0 }
   .social a { font-size: 18px; width: 34px }
-  .pair { gap: 25px }
+  .featured, .pair { gap: 25px }
   .stack li { font-size: 12px; padding-inline: 7px }
   .demo { right: 10px; bottom: 10px }
   .degrees { gap: 20px; flex-wrap: wrap }
@@ -253,7 +259,7 @@ footer a:hover { text-decoration: underline }
   nav a { padding: 12px 0 }
   .talk { font-size: 13px; padding: 0; border: 0; gap: 3px; color: var(--blue) }
   .talk:hover { color: var(--ink); background: none }
-  .intro, .job, .pair, .about, #contact .wrap { grid-template-columns: 1fr }
+  .intro, .job, .featured, .pair, .about, #contact .wrap { grid-template-columns: 1fr }
   .intro { gap: 30px; padding: 40px 0 30px }
   h1 { font-size: min(12.15vw,72px) }
   .focus { font-size: min(4.75vw,28px); margin-top: 10px }
@@ -265,7 +271,8 @@ footer a:hover { text-decoration: underline }
   .projects { display: flex; flex-direction: column; padding-top: 34px }
   .heading { display: contents }
   .heading a { order: 1; margin-top: 28px }
-  .pair { gap: 42px; margin-top: 26px }
+  .featured { gap: 0; margin-top: 26px; padding-bottom: 0; border: 0 }
+  .pair { gap: 42px; margin-top: 42px }
   .overline { margin: 19px 0 9px }
   .art { border-radius: 9px }
   h2 { font-size: clamp(30px,7.5vw,36px) }

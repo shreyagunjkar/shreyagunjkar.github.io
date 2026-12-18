@@ -8,6 +8,10 @@ I’m an AI and Data Science student in Pune, graduating in 2027. I built Python
 
 ## Selected projects
 
+**AssetLens** · [Try live search](https://shreyagunjkar-assetlens-demo-wyyro0.streamlit.app/) · [Explore saved results](https://shreyagunjkar.github.io/assetlens/) · [Source code](https://github.com/shreyagunjkar/assetlens)
+
+I built a search engine for 6,599 public 3D models that accepts a text description or reference image. I trained a lightweight OpenCLIP adapter in PyTorch and used FAISS for exact search. Across 200 local requests per input type after warmup, the API’s 95th percentile latency was 13.38 ms for text and 20.08 ms for images.
+
 **Low-light face recognition** · First author, [IEEE ETFI 2026](https://ieeexplore.ieee.org/document/11484101) · [Source code](https://github.com/shreyagunjkar/face-recognition-in-low-light-conditions)
 
 I built a real-time interface for recognizing faces in dim lighting. I compared a fine-tuned MobileNetV2 model with a hybrid CNN using the same image enhancement pipeline.
